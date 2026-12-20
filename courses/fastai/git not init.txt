@@ -1,0 +1,11 @@
+fastai-course/
+├── README.md
+├── lesson-01-getting-started/
+├── lesson-02-deployment/
+├── lesson-03-neural-networks/
+├── lesson-04-nlp/
+├── lesson-05-from-scratch/
+├── lesson-06-random-forests/
+├── lesson-07-collaborative-filtering/
+├── lesson-08-cnns/
+└── projects/

@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
