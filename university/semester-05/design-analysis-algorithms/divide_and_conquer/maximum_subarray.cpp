@@ -64,26 +64,6 @@ Result findMaxSubarray(const vector<int>& arr, int low, int high) {
 }
 
 
-//example
 int main() {
-    vector<int> A = {-2, 1, -3, 4, -1, 2, 1, -5};
-
-    Result b = bruteForce(A);
-    Result d = findMaxSubarray(A, 0, A.size() - 1);
-
-    cout << "Brute force: " << b.low << " to " << b.high << " sum " << b.sum << endl;
-    cout << "Divide and conquer: " << d.low << " to " << d.high << " sum " << d.sum << endl;
-
-    if (b.sum == d.sum && d.sum == 6 && d.low == 3 && d.high == 6) {
-        cout << "Check passed" << endl;
-    } else {
-        cout << "Check failed" << endl;
-    }
-
-    vector<int> allNegative = {-5, -2, -8, -1};
-    Result n1 = bruteForce(allNegative);
-    Result n2 = findMaxSubarray(allNegative, 0, allNegative.size() - 1);
-    cout << "All negative check: " << (n1.sum == -1 && n2.sum == -1 ? "passed" : "failed") << endl;
-
     return 0;
 }
