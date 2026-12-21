@@ -64,7 +64,7 @@ Result findMaxSubarray(const vector<int>& arr, int low, int high) {
 }
 
 
-
+//example
 int main() {
     vector<int> A = {-2, 1, -3, 4, -1, 2, 1, -5};
 
