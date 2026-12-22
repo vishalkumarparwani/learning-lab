@@ -35,7 +35,12 @@ int LCS(const string& A, const string& B) {
 
 
 // Longest palindrome subsequence:
-// int lpsBrute();
+int lpsBrute(const string& s, int i, int j) {
+    if(i > j) return 0;
+    if(i == j) return 1;
+    if(s[i] == s[j]) return 2 + lpsBrute(s, i+1, j-1);
+    return max(lpsBrute(s, i+1, j), lpsBrute(s, i, j-1));
+}
 
 
 int main() {
