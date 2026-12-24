@@ -8,7 +8,7 @@
 - [Report 4 – Perceived Accessibility](https://www.figma.com/design/BwvyaM85rOu8CFcK8cSwHt?node-id=2-13)
 - [Report 5 – Accessibility Overlays](https://www.figma.com/design/BwvyaM85rOu8CFcK8cSwHt?node-id=2-181)
 
-## Reports	
+## Reports
 
 All five Word reports are available in the [`reports`](./reports/) folder.
 
@@ -17,5 +17,3 @@ All five Word reports are available in the [`reports`](./reports/) folder.
 ## HTML Source Code
 
 [View Figma Prototype Links HTML](./figma_prototype_links.html)
-
-[View Recordings](./recordings/)
